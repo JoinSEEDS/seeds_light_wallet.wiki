@@ -1,0 +1,73 @@
+# Telos Mainnet Tests
+
+## Build Info
+
+### Platform Version (Build)
+Example: iOS 2.3.0 (55)
+
+### Build Source
+Example: TestFlight
+
+## Onboarding & Login
+
+- [ ] Onboarding
+  - [ ] Tap through onboarding screens
+  - [ ] Join Now
+- [ ] Login > Use Recovery Phrase
+- [ ] Login > Import Private Key
+- [ ] Login > Recover your account (to the point of getting the Key Guarding link)
+
+## Transactions
+- [ ] Send Seeds
+- [ ] Receive Seeds
+  - [ ] Generate link
+  - [ ] Use link
+- [ ] Transaction History
+
+## QR Scan
+- [ ] Gratitude Flow
+- [ ] Make Payment
+
+Multi-Currency Cards Display
+
+## Explore
+- [ ] Vote
+- [ ] Plant Seeds
+- [ ] Unplant Seeds
+- [ ] Get Seeds link
+
+## Profile
+- [ ] Edit Name
+- [ ] Citizen
+- [ ] Contribution Score
+- [ ] Currency
+
+## Profile > Security
+- [ ] Export Private Key
+- [ ] Export Recovery Phrase
+- [ ] Key Guardians
+  - [ ] Remove all guardians
+  - [ ] Invite 3 guardians
+  - [ ] Accept as 3 guardians
+  - [ ] Activate
+- [ ] Secure with Pin
+- [ ] Secure with Touch/Face ID
+
+# Telos Testnet Tests
+
+## Build Info
+
+### Platform Version (Build)
+Example: iOS 2.3.0 (55)
+
+### Build Source
+Example: https://github.com/JoinSEEDS/seeds_light_wallet/tree/release/2.3.0
+
+## Explore
+- [ ] Invite a Friend
+
+## QR Scan
+- [ ] Accept invitation
+
+## Link
+- [ ] Accept invitation
