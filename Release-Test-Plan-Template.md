@@ -13,9 +13,9 @@ Example: TestFlight
 - [ ] Onboarding
   - [ ] Tap through onboarding screens
   - [ ] Join Now
+- [ ] Login > Recover your account (to the point of getting the Key Guarding link)
 - [ ] Login > Use Recovery Phrase
 - [ ] Login > Import Private Key
-- [ ] Login > Recover your account (to the point of getting the Key Guarding link)
 
 ## Transactions
 - [ ] Send Seeds
