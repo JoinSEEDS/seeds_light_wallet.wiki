@@ -23,12 +23,11 @@ Example: TestFlight
   - [ ] Generate link
   - [ ] Use link
 - [ ] Transaction History
+- [ ] Multi-Currency Cards Display
 
 ## QR Scan
 - [ ] Gratitude Flow
 - [ ] Make Payment
-
-Multi-Currency Cards Display
 
 ## Explore
 - [ ] Vote
