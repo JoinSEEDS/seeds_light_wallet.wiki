@@ -20,14 +20,15 @@ Example: TestFlight
 ## Transactions
 - [ ] Send Seeds
 - [ ] Receive Seeds
-  - [ ] Generate link
-  - [ ] Use link
+  - [ ] Generate QR code & link (Payment 1)
+  - [ ] Generate QR code & link (Payment 2)
+  - [ ] Use Payment 1 link
 - [ ] Transaction History
 - [ ] Multi-Currency Cards Display
 
 ## QR Scan
-- [ ] Gratitude Flow
-- [ ] Make Payment
+- [ ] Complete Gratitude Flow
+- [ ] Scan Payment 2 QR and make payment
 
 ## Explore
 - [ ] Vote
