@@ -64,10 +64,11 @@ Example: iOS 2.3.0 (55)
 Example: https://github.com/JoinSEEDS/seeds_light_wallet/tree/release/2.3.0
 
 ## Explore
-- [ ] Invite a Friend
+- [ ] Invite a Friend (Invitation 1)
+- [ ] Invite a Friend (Invitation 2)
 
 ## QR Scan
-- [ ] Accept invitation
+- [ ] Accept Invitation 1
 
 ## Link
-- [ ] Accept invitation
+- [ ] Accept Invitation 2
