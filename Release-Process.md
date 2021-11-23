@@ -58,6 +58,6 @@ DRAFT: 2021-11-23
 - [ ] Populate notes from https://github.com/JoinSEEDS/seeds_light_wallet/projects > release project > Reviewer approved > Release Notes
 - [ ] `Publish release`
 
-# Clean-up
+# Clean up
 - [ ] Close completed tickets
 - [ ] Archive release project
