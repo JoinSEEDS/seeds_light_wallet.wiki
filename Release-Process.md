@@ -59,3 +59,4 @@ DRAFT: 2021-11-23
 
 # Clean-up
 - [ ] Close completed tickets
+- [ ] Archive release project
