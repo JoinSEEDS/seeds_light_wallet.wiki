@@ -27,6 +27,7 @@ DRAFT: 2021-11-23
 - [ ] Distribute App > Upload
 
 # Complete release testing
+- [ ] https://github.com/JoinSEEDS/seeds_light_wallet/wiki/Release-Test-Plan-Template
 - [ ] Android
 - [ ] iOS
 
