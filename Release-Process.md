@@ -1,1 +1,61 @@
-TBD.
+DRAFT: 2021-11-23
+
+# Prepare Release Notes
+- [ ] Go to https://github.com/JoinSEEDS/seeds_light_wallet/projects > release project
+- [ ] Make a new `Release Notes` note in the `Reviewer approved` column
+
+# Make a release branch
+- [ ] Pull master
+- [ ] Create a new release branch from master (`release/2.x.x`)
+- [ ] Open pubspec.yaml 
+- [ ] Update the version to new release and increment the build number by 1 (example: `2.4.0+60`)
+- [ ] Make a PR to the release branch
+
+# Prepare and submit Android build
+- [ ] Run `flutter build appbundle --no-sound-null-safety lib/main.dart`
+- [ ] Open path to .aab file
+- [ ] Go to https://play.google.com/console/u/1/developers/5943028651696247178/app/4974009259455897319/tracks/open-testing
+- [ ] `Create new release`
+- [ ] Upload .aab
+
+# Prepare and submit iOS build
+- [ ] Run `flutter build ios --no-sound-null-safety lib/main.dart`
+- [ ] Open `Runner.xcworkspace` in Xcode
+- [ ] Double-check version and build number 
+- [ ] Select ‘Any iOS Device (arm64)’
+- [ ] Product > Archive
+- [ ] Distribute App > Upload
+
+# Complete release testing
+- [ ] Android
+- [ ] iOS
+
+# Add Release Changes, if needed
+- [ ] Make a PR against `release/2.x.x`
+- [ ] Merge into `release/2.x.x`
+- [ ] Make a PR against `master`
+- [ ] Merge into `master`
+- [ ] Repeat prepare and submit steps for Android and iOS builds
+- [ ] Repeat release testing steps as needed
+
+# Release Android build
+- https://play.google.com/console/u/1/developers/5943028651696247178/app/releases/overview
+- Releases overview > Open Testing release > Promote release > Production
+- Roll out
+
+# Submit iOS build for review & release
+- [ ] Go to https://appstoreconnect.apple.com/apps/1507143650/appstore/ios/version/deliverable
+- [ ] Create a new release
+- [ ] Populate release notes
+- [ ] Add a build
+- [ ] Submit for review
+
+# Create a GitHub release
+- [ ] Go to https://github.com/JoinSEEDS/seeds_light_wallet/releases/new
+- [ ] Choose a tag: `v2.x.x`
+- [ ] Target: `release/v2.x.x`
+- [ ] Populate notes from https://github.com/JoinSEEDS/seeds_light_wallet/projects > release project > Reviewer approved > Release Notes
+- [ ] `Publish release`
+
+# Clean-up
+- [ ] Close completed tickets
