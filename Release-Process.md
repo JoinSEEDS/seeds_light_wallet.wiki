@@ -9,7 +9,7 @@ DRAFT: 2021-11-23
 - [ ] Create a new release branch from master (`release/2.x.x`)
 - [ ] Open pubspec.yaml 
 - [ ] Update the version to new release and increment the build number by 1 (example: `2.4.0+60`)
-- [ ] Make a PR to the release branch
+- [ ] Make a PR against the release branch
 
 # Prepare and submit Android build
 - [ ] Run `flutter build appbundle --no-sound-null-safety lib/main.dart`
