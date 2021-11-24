@@ -27,9 +27,8 @@ DRAFT: 2021-11-23
 - [ ] Distribute App > Upload
 
 # Complete release testing
-- [ ] https://github.com/JoinSEEDS/seeds_light_wallet/wiki/Release-Test-Plan-Template
-- [ ] Android
-- [ ] iOS
+- [ ] Execute [Test Plan](https://github.com/JoinSEEDS/seeds_light_wallet/wiki/Release-Test-Plan-Template) for the Android build
+- [ ] Execute [Test Plan](https://github.com/JoinSEEDS/seeds_light_wallet/wiki/Release-Test-Plan-Template) for the iOS build
 
 # Add Release Changes, if needed
 - [ ] Make a PR against `release/2.x.x`
