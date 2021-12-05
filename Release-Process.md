@@ -17,6 +17,7 @@ DRAFT: 2021-11-23
 - [ ] Go to https://play.google.com/console/u/1/developers/5943028651696247178/app/4974009259455897319/tracks/open-testing
 - [ ] `Create new release`
 - [ ] Upload .aab
+- [ ] Populate Release Notes
 
 # Prepare and submit iOS build
 - [ ] Run `flutter build ios --no-sound-null-safety lib/main.dart`
@@ -39,9 +40,9 @@ DRAFT: 2021-11-23
 - [ ] Repeat release testing steps as needed
 
 # Release Android build
-- https://play.google.com/console/u/1/developers/5943028651696247178/app/releases/overview
-- Releases overview > Open Testing release > Promote release > Production
-- Roll out
+- [ ] https://play.google.com/console/u/1/developers/5943028651696247178/app/releases/overview
+- [ ] Releases overview > Open Testing release > Promote release > Production
+- [ ] Roll out
 
 # Submit iOS build for review & release
 - [ ] Go to https://appstoreconnect.apple.com/apps/1507143650/appstore/ios/version/deliverable
