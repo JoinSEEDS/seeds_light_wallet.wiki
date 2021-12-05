@@ -1,5 +1,3 @@
-DRAFT: 2021-11-23
-
 # Prepare Release Notes
 - [ ] Go to https://github.com/JoinSEEDS/seeds_light_wallet/projects > release project
 - [ ] Make a new `Release Notes` note in the `Reviewer approved` column
