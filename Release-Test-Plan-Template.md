@@ -65,10 +65,12 @@ Example: https://github.com/JoinSEEDS/seeds_light_wallet/tree/release/2.3.0
 
 ## Explore
 - [ ] Invite a Friend (Invitation 1)
+- [ ] Cancel Invitation 1
 - [ ] Invite a Friend (Invitation 2)
+- [ ] Invite a Friend (Invitation 3)
 
 ## QR Scan
-- [ ] Accept Invitation 1
+- [ ] Accept Invitation 2
 
 ## Link
-- [ ] Accept Invitation 2
+- [ ] Accept Invitation 3
