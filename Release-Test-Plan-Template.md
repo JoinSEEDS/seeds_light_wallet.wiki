@@ -70,7 +70,7 @@ Example: https://github.com/JoinSEEDS/seeds_light_wallet/tree/release/2.3.0
 - [ ] Invite a Friend (Invitation 3)
 
 ## QR Scan
-- [ ] Accept Invitation 2
+- [ ] Accept Invitation 2 and create an account
 
 ## Link
 - [ ] Accept Invitation 3
