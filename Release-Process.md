@@ -16,6 +16,9 @@
 - [ ] `Create new release`
 - [ ] Upload .aab
 - [ ] Populate Release Notes
+- `Save`
+- `Review release`
+- `Start rollout to Open testing > Roll out`
 
 # Prepare and submit iOS build
 - [ ] Run `flutter build ios --no-sound-null-safety lib/main.dart`
