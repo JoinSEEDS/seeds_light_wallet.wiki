@@ -16,9 +16,11 @@
 - [ ] `Create new release`
 - [ ] Upload .aab
 - [ ] Populate Release Notes
-- `Save`
-- `Review release`
-- `Start rollout to Open testing > Roll out`
+- [ ] `Save`
+- [ ] `Review release`
+- [ ] `Start rollout to Open testing > Roll out`
+- [ ] Wait for the review to complete and the build become available in Play Store Beta
+- [ ] Install the Beta app
 
 # Prepare and submit iOS build
 - [ ] Run `flutter build ios --no-sound-null-safety lib/main.dart`
@@ -27,6 +29,8 @@
 - [ ] Select ‘Any iOS Device (arm64)’
 - [ ] Product > Archive
 - [ ] Distribute App > Upload
+- [ ] Wait for the build to become available in TestFlight
+- [ ] Install the build from TestFlight
 
 # Complete release testing
 - [ ] Execute [Test Plan](https://github.com/JoinSEEDS/seeds_light_wallet/wiki/Release-Test-Plan-Template) for the Android build
