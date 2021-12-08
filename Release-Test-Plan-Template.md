@@ -1,3 +1,26 @@
+# Telos Testnet Tests
+
+## Build Info
+
+### Platform Version (Build)
+Example: iOS 2.3.0 (55)
+
+### Build Source
+Example: https://github.com/JoinSEEDS/seeds_light_wallet/tree/release/2.3.0
+
+## Explore
+- [ ] Create Invitation 1
+- [ ] Cancel Invitation 1
+- [ ] Create Invitation 2
+- [ ] Create Invitation 3
+
+## QR Scan
+- [ ] Accept Invitation 2
+- [ ] Create an account
+
+## Link
+- [ ] Accept Invitation 3
+
 # Telos Mainnet Tests
 
 ## Build Info
@@ -52,26 +75,3 @@ Example: TestFlight
   - [ ] Activate
 - [ ] Secure with Pin
 - [ ] Secure with Touch/Face ID
-
-# Telos Testnet Tests
-
-## Build Info
-
-### Platform Version (Build)
-Example: iOS 2.3.0 (55)
-
-### Build Source
-Example: https://github.com/JoinSEEDS/seeds_light_wallet/tree/release/2.3.0
-
-## Explore
-- [ ] Create Invitation 1
-- [ ] Cancel Invitation 1
-- [ ] Create Invitation 2
-- [ ] Create Invitation 3
-
-## QR Scan
-- [ ] Accept Invitation 2
-- [ ] Create an account
-
-## Link
-- [ ] Accept Invitation 3
