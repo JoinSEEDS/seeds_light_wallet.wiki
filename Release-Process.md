@@ -46,8 +46,8 @@
 
 # Release Android build
 - [ ] https://play.google.com/console/u/1/developers/5943028651696247178/app/releases/overview
-- [ ] Releases overview > Open Testing release > Promote release > Production
-- [ ] Roll out
+- [ ] Releases overview > Open Testing release > Release summary > Promote release > Production
+- [ ] Review release > Start rollout to Production > Roll out
 
 # Submit iOS build for review & release
 - [ ] Go to https://appstoreconnect.apple.com/apps/1507143650/appstore/ios/version/deliverable
