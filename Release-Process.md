@@ -11,7 +11,7 @@
 
 # Prepare and submit Android build
 - [ ] Run `flutter build appbundle --no-sound-null-safety lib/main.dart`
-- [ ] Open path to .aab file
+- [ ] `open ./build/app/outputs/bundle/release/`
 - [ ] Go to https://play.google.com/console/u/1/developers/5943028651696247178/app/4974009259455897319/tracks/open-testing
 - [ ] `Create new release`
 - [ ] Upload .aab
