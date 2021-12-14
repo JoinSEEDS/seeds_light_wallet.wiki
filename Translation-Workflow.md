@@ -1,7 +1,7 @@
 # Create new keys (Developer)
 
 1. Open `lib/l10n/app_en.arb`.
-2. Add a new key. For example:
+2. Add a new key. For example (and see [more examples](https://phrase.com/blog/posts/flutter-localization/#Basic_Translation_Messages)):
 ```
 "helloWorld": "Hello, world!"
 ```
