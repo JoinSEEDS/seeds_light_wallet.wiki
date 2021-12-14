@@ -12,7 +12,7 @@ final t = AppLocalizations.of(context)!;
 ..
 title: t.helloWorld,
 ```
-5. Push changes (to automatically update WebLate repo).
+5. Push changes (to automatically update Weblate repo).
 
 # Translate (Translator)
 
@@ -21,4 +21,5 @@ title: t.helloWorld,
 3. Translate strings.
 
 # Merge in translations (Developer)
-1. Create a PR from the WebLate push branch against `master`.
+1. Weblate will periodically push changes to its push branch.
+1. Periodically create a PR from the Weblate push branch against `master`.
