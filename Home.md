@@ -1,3 +1,1 @@
-Welcome to the seeds_light_wallet wiki!
-
-[[Release Process]]
+Welcome to the SEEDS Light Wallet wiki.
