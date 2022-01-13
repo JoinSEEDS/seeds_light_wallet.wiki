@@ -5,7 +5,7 @@
 ```
 "helloWorld": "Hello, world!"
 ```
-3. Rebuild or restart the app (to regenerate files in `.dart_tool/flutter_gen/gen_l10n/`).
+3. Rebuild or restart the app (to regenerate files in `.dart_tool/flutter_gen/gen_l10n/`). IMPORTANT: use `Debug Anyway` to ignore errors and force file regeneration.
 4. Use the new key in code. For example:
 ```
 final t = AppLocalizations.of(context)!;
@@ -24,3 +24,5 @@ title: t.helloWorld,
 # Merge in translations (Developer)
 1. Weblate will periodically push changes to the `weblate` branch.
 1. Periodically create a PR from the Weblate push branch against `master`.
+
+# Migrate `.i18n.dart` files to `.arb`
