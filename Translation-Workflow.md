@@ -12,14 +12,15 @@ final t = AppLocalizations.of(context)!;
 ..
 title: t.helloWorld,
 ```
-5. Push changes (to automatically update Weblate repo).
+5. Make and merge a PR against `master`.
+6. Merge `master` into `weblate` to automatically update the [Weblate repo](https://translate.hypha.earth/projects/seeds-light-wallet/flutter-app/).
 
 # Translate (Translator)
 
-1. Go to https://translate.hypha.earth/projects/light-wallet/light-wallet-app/.
+1. Go to https://translate.hypha.earth/projects/seeds-light-wallet/flutter-app/.
 2. Click `Language > Translate`.
 3. Translate strings.
 
 # Merge in translations (Developer)
-1. Weblate will periodically push changes to its push branch.
+1. Weblate will periodically push changes to the `weblate` branch.
 1. Periodically create a PR from the Weblate push branch against `master`.
