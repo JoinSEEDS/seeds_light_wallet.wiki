@@ -8,9 +8,9 @@
 3. Rebuild or restart the app (to regenerate files in `.dart_tool/flutter_gen/gen_l10n/`). IMPORTANT: use `Debug Anyway` to ignore errors and force file regeneration.
 4. Use the new key in code. For example:
 ```
-final t = AppLocalizations.of(context)!;
+final localization = AppLocalizations.of(context)!;
 ..
-title: t.helloWorld,
+title: localization.helloWorld,
 ```
 5. Make and merge a PR against `master`.
 6. Merge `master` into `weblate` to automatically update the [Weblate repo](https://translate.hypha.earth/projects/seeds-light-wallet/flutter-app/).
