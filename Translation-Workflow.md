@@ -24,5 +24,3 @@ title: localization.helloWorld,
 # Merge in translations (Developer)
 1. Weblate will periodically push changes to the `weblate` branch.
 1. Periodically create a PR from the Weblate push branch against `master`.
-
-# Migrate `.i18n.dart` files to `.arb`
