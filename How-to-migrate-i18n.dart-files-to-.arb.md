@@ -61,4 +61,4 @@ For example, for Spanish:
 - Merge `master` into `weblate` to automatically update the Weblate repo and allow translators to add missing translations
 
 # Complete example
-https://github.com/JoinSEEDS/seeds_light_wallet/pull/1481
+https://github.com/JoinSEEDS/seeds_light_wallet/pull/1481/files
