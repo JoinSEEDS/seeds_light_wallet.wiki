@@ -5,7 +5,9 @@
 ```
 "helloWorld": "Hello, world!"
 ```
-3. Rebuild or restart the app (to regenerate files in `.dart_tool/flutter_gen/gen_l10n/`). IMPORTANT: use `Debug Anyway` to ignore errors and force file regeneration.
+3. Rebuild or restart the app (to regenerate files in `.dart_tool/flutter_gen/gen_l10n/`).
+- IMPORTANT: use `Debug Anyway` to ignore errors and force file regeneration
+
 4. Use the new key in code. For example:
 ```
 import 'package:flutter_gen/gen_l10n/app_localizations.dart';
