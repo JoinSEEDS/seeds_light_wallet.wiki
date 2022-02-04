@@ -25,7 +25,6 @@
 # Prepare and submit iOS build
 - [ ] Run `flutter build ios --no-sound-null-safety lib/main.dart`
 - [ ] `open ios/Runner.xcworkspace`
-- [ ] Double-check version and build number 
 - [ ] Select ‘Any iOS Device (arm64)’
 - [ ] Product > Archive
 - [ ] Distribute App > Upload
