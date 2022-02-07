@@ -58,6 +58,7 @@ Example: TestFlight
 - [ ] Plant Seeds
 - [ ] Unplant Seeds
 - [ ] Get Seeds link
+- [ ] Swap Seeds
 
 ## Profile
 - [ ] Edit Name
